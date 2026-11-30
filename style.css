@@ -61,15 +61,13 @@ h1, h2, h3 {
     padding: 0 30px;
 }
 
-/* Logó egyedi méretezése és nyújtása */
 .nav-logo img {
-    height: 170px;         /* Jelentősen megnövelt magasság */
-    width: 320px;         /* Hozzáigazított szélesség a jó arányokért */
+    height: 170px;       
+    width: 320px;        
     display: block;
-    object-fit: fill;     /* Kényszeríti a képet a nagyobb méret kitöltésére */
+    object-fit: fill;    
 }
 
-/* Menüpontok linkjei */
 .nav-links {
     display: flex;
     gap: 35px;
@@ -87,12 +85,10 @@ h1, h2, h3 {
     position: relative;
 }
 
-/* Hover effektus: átváltás neon zöldre */
 .nav-link:hover, .nav-link.active {
     color: var(--primary-neon);
 }
 
-/* Alsó vonal animáció hover esetén */
 .nav-link::after {
     content: '';
     position: absolute;
@@ -108,7 +104,6 @@ h1, h2, h3 {
     width: 100%;
 }
 
-/* Jobb oldali Join Us gomb stílusa */
 .btn-join {
     display: inline-block;
     padding: 10px 24px;
@@ -129,7 +124,6 @@ h1, h2, h3 {
     box-shadow: 0 0 15px rgba(114, 241, 11, 0.6);
 }
 
-/* Reszponzív beállítás mobilos nézethez */
 @media (max-width: 768px) {
     .nav-links, .nav-actions { display: none; } 
 }
