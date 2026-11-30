@@ -1,14 +1,13 @@
-const express = require("express")
-const app = express()
+const express = require("express");
+const app = express();
 
-app.get("/",(req,res)=>{
-    res.send("Első oldal")
-})
-app.get("/masodik",(req,res)=>{
-    res.render("belso.ejs")
-})
+const elso = require("./backend/elso.js")
+app.use("/elso",elso);
+
+const masodik = require("./backend/masodik.js");
+app.use("/masodik", masodik);
 
 const PORT = 3000;
 app.listen(PORT,()=>{
-    console.log("Szerver fut")
+    console.log("A szerver fut");
 })
