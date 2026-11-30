@@ -15,7 +15,7 @@ router.get("/be",(req,res)=>{
 
 router.post("/be",(req,res)=>{
     const {body} = req;
-    const newCoach = {id:edzo.length+1, ...body}
+    const newCoach = {id:edzo.length+1, ...body};
     edzo.push(newCoach);
     res.status(201).send(newCoach);
 })
